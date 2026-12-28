@@ -1,0 +1,7 @@
+# Direct runtime dependencies used for local validation.
+# Install the appropriate PyTorch CPU/CUDA build before this file if needed.
+torch==2.13.0
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.9
