@@ -16,7 +16,7 @@ The repository contains numerical experiments for identifying Young's modulus (`
 Clone the repository:
 
 ```bash
-git clone https://github.com/yenngoc1809/L3ARN_PINN.git
+git clone [https://github.com/yenngoc1809/L3ARN_PINN.git](https://github.com/SIMOGroup/L3ARN-PINN.git)
 cd L3ARN_PINN
 ```
 
